@@ -18,9 +18,10 @@ Voici quelques projets sur lesquels j'ai travaillé :
 
 | Projet | Description |
 |--------|-------------|
-| **Platforms de formtion de ABELAB** | Application web de gestion de produits avec PHP/MySQL |
-| **SITE WEB DE ITN** | Portfolio en HTML, CSS et Bootstrap pour présenter mes projets |
-| **Plateform de URUMURI_ICSB** | App React Native pour gérer les étudiants et projets |
+| **Plateforme de formation ABELAB** | Application web pour la gestion et le suivi des formations, développée avec PHP et MySQL. |
+| **Site web de l'ITN** | Site web institutionnel développé avec HTML, CSS et Bootstrap pour présenter les activités et projets de l'école. |
+| **Plateforme URUMURI ICSB** | Application mobile React Native pour gérer les activités de l'association URUMURI, accompagnant la jeunesse et le suivi des projets. |
+
 
 Pour plus de projets, consulte [mon GitHub](https://github.com/Dushimepaul).
 
